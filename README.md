@@ -78,3 +78,6 @@ Verify important formulas and technical information.
 
 Developed as an AI-based educational project
 using open-source technologies.
+## 📸 Application Screenshot
+
+![AI Study Assistant](screenshot.png)
